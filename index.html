@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>😂 Roast Me! or Compliment Me? 🥰</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="top-bar">
+      <h1>😂 Roast Me! or Compliment Me? 🥰</h1>
+      <button id="toggleMode">🌗</button>
+      <button id="leaderIcon">🏆</button>
+    </header>
+
+    <div id="startPage">
+      <input type="text" id="username" placeholder="Enter your name" />
+      <button id="startBtn">Start Game</button>
+    </div>
+
+    <div id="gamePage" style="display: none;">
+      <button id="backBtn">⬅ Back</button>
+      <p id="question"></p>
+      <input type="text" id="answer" placeholder="Your answer..." />
+      <button id="nextBtn">Next</button>
+
+      <p id="response"></p>
+      <div id="feedbackSection" style="display: none;">
+        <p>Was it funny?</p>
+        <button class="judgeBtn" data-vote="yes">🤣 Yes</button>
+        <button class="judgeBtn" data-vote="no">🙄 No</button>
+      </div>
+
+      <button id="speakBtn">🔊 Speak</button>
+      <button id="shareBtn">📤 Share Roast</button>
+      <p>Score: <span id="score">0</span></p>
+    </div>
+
+    <div id="leaderboardSection" style="display: none;">
+      <h2>🏆 Leaderboard</h2>
+      <ul id="leaderboard"></ul>
+    </div>
+
+    <div id="customSection">
+      <h3>✍️ Add Your Own Questions</h3>
+      <input type="text" id="customQuestion" placeholder="Type your question..." />
+      <button id="addQuestion">Add</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
